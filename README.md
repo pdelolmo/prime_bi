@@ -16,5 +16,5 @@ Proyecto de Business Intelligence para centralizar la información de consultore
 - Puerto: `5432`
 
 ---
-> 💡 *Autor: [Tu nombre]*  
+> Autor: Pablo del Olmo Somolinos  
 > Fecha de inicio: noviembre 2025
